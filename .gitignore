@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.json
+!package.json
+concorrentes/
+saida/
+.DS_Store
+Thumbs.db
